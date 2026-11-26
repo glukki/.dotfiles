@@ -300,6 +300,11 @@ plugins {
 //
 // mouse_mode false
 
+// Whether Ctrl+ScrollWheel resizes panes (requires zellij 0.45.1+)
+// Default: true
+//
+mouse_scroll_resize false
+
 // Configure the scroll back buffer size
 // This is the number of lines zellij stores for each pane in the scroll back
 // buffer. Excess number of lines are discarded in a FIFO fashion.
