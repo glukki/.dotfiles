@@ -82,6 +82,7 @@ brew install \
   ffmpeg \
   gh \
   git \
+  git-filter-repo \
   git-lfs \
   gnu-time \
   go \
