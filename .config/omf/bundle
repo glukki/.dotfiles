@@ -3,5 +3,4 @@ package foreign-env
 package gi
 package gityaw
 package https://github.com/jhillyerd/plugin-git
-package nvm
 theme default

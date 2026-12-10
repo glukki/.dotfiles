@@ -57,6 +57,7 @@ chsh -s $FISH_PATH
 curl https://raw.githubusercontent.com/oh-my-fish/oh-my-fish/master/bin/install | fish
 omf install
 fish -c 'curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher update'
+fish -c 'nvm install lts'
 
 # Containers
 # Note: `molten-vk-krunkit` formula conflicts with `molten-vk` formula
@@ -95,7 +96,6 @@ brew install \
   micro \
   neovim \
   node \
-  nvm \
   rclone \
   rtmpdump \
   rustup \
