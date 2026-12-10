@@ -56,6 +56,7 @@ echo $FISH_PATH | sudo tee -a /etc/shells
 chsh -s $FISH_PATH
 curl https://raw.githubusercontent.com/oh-my-fish/oh-my-fish/master/bin/install | fish
 omf install
+fish -c 'curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher update'
 
 # Containers
 # Note: `molten-vk-krunkit` formula conflicts with `molten-vk` formula
