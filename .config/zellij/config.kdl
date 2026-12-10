@@ -369,8 +369,10 @@ mouse_scroll_resize false
 //
 // disable_session_metadata true
 
-// Zellij terminal (macOS app): colors match alacritty
+// Zellij terminal (macOS app): font and colors match alacritty
 terminal {
+    font "Hack Nerd Font"
+
     // KDE Breeze (Ported from Konsole)
     theme {
         foreground "#fcfcfc"
