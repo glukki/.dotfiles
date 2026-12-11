@@ -1,4 +1,3 @@
-package brew
 package foreign-env
 package gi
 package gityaw
