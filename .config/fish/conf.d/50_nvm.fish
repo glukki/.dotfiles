@@ -1,4 +1,4 @@
-echo 10_nvm
+echo 50_nvm
 
 # nvm.fish (installed by fisher from fish_plugins). Its conf.d/nvm.fish loads after
 # this file and prepends the default version's bin to PATH, ahead of Homebrew's node.

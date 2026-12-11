@@ -1,4 +1,4 @@
-echo 99_npm
+echo 50_npm
 
 ## npm
 abbr -a npmR npm run-script

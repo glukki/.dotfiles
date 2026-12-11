@@ -1,4 +1,4 @@
-echo 50_omf
+echo 75_omf
 
 # Path to Oh My Fish install.
 set -q XDG_DATA_HOME

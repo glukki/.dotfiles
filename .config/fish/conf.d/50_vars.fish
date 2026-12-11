@@ -1,4 +1,4 @@
-echo 10_vars
+echo 50_vars
 
 ## secret vars
 

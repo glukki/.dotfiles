@@ -1,4 +1,4 @@
-echo 10_apps
+echo 50_apps
 
 ## apps
 abbr -a caff caffeinate -i

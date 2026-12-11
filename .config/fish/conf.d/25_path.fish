@@ -1,4 +1,4 @@
-echo 10_path
+echo 25_path
 
 ## path
 # Homebrew goes on this session's PATH, not the universal fish_user_paths, so nvm.fish stays ahead of it.

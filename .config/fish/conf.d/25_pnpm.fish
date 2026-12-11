@@ -1,4 +1,4 @@
-echo 10_pnpm
+echo 25_pnpm
 
 ## pnpm
 set -gx PNPM_HOME "$HOME/Library/pnpm"
