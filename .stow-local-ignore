@@ -11,6 +11,7 @@
 ^/COPYING
 ^/Makefile
 
-# micro state, written by micro at runtime
+# micro state and plugins, written by micro at runtime
 ^/\.config/micro/buffers
 ^/\.config/micro/backups
+^/\.config/micro/plugins

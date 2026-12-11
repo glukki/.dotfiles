@@ -110,6 +110,9 @@ brew install \
   xclip \
   yt-dlp
 
+# Micro
+micro -plugin install editorconfig
+
 # Git
 sudo git lfs install --system
 
