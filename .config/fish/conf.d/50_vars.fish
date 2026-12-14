@@ -21,3 +21,5 @@ end
 ## public vars
 set -gx EDITOR 'micro'
 set -gx HOMEBREW_CLEANUP_MAX_AGE_DAYS '7'
+# Claude Code does not detect hyperlink support in the Zellij app; force OSC 8 links (open with Cmd+click).
+set -gx FORCE_HYPERLINK '1'
